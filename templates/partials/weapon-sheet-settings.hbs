@@ -1,0 +1,88 @@
+<div class="weapon-settings">
+  <div>
+    <table>
+      <thead>
+        <tr>
+          <th>{{localize "mythic.weaponSheet.settings.hasShields"}}
+          <th>{{localize "mythic.weaponSheet.settings.hasStats"}}
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>
+            <input
+              name="system.shields.has"
+              type="checkbox"
+              {{checked system.shields.has}}
+            />
+          </td>
+          <td>
+            <input
+              name="system.characteristics.has"
+              type="checkbox"
+              {{checked system.characteristics.has}}
+            />
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    {{> "systems/mythic/templates/partials/shields.hbs" system.shields}}
+    {{> "systems/mythic/templates/partials/characteristics.hbs" system.characteristics}}
+  </div>
+  <span>
+    {{localize "mythic.weaponSheet.settings.context.blurb"}}:&nbsp;
+    <a href="{{localize "mythic.weaponSheet.settings.context.link"}}">
+      {{localize "mythic.weaponSheet.settings.context.linkText"}}
+    </a>
+  </span>
+  <div class="weapon-setting">
+    <h4>{{localize "mythic.weaponSheet.settings.firearmType.field"}}</h4>
+    <select name="system.settings.firearmType">
+      {{selectOptions config.weaponSettings.firearmType selected=system.settings.firearmType localize=true}}
+    </select>
+    <p>{{localize (concat "mythic.weaponSheet.settings.firearmTypeDescriptions." system.settings.firearmType)}}</p>
+  </div>
+  <div class="weapon-setting">
+    <h4>{{localize "mythic.weaponSheet.settings.barrel.field"}}</h4>
+    <select name="system.settings.barrel">
+      {{selectOptions config.weaponSettings.barrel selected=system.settings.barrel localize=true}}
+    </select>
+    <div class="weapon-setting-descriptions">
+      {{#with system.settings.barrel}}
+        <p>{{localize (concat "mythic.weaponSheet.settings.barrelLengths." this)}}</p>
+        <p>{{localize (concat "mythic.weaponSheet.settings.barrelDescriptions." this)}}</p>
+      {{/with}}
+    </div>
+  </div>
+  <div class="weapon-setting">
+    <h4>{{localize "mythic.weaponSheet.settings.bulletDiameter.field"}}</h4>
+    <input
+      name="system.settings.bulletDiameter"
+      type="number"
+      data-dtype="Number"
+      value="{{system.settings.bulletDiameter}}"
+      onfocus="this.select()"
+    />
+    <p>{{localize "mythic.weaponSheet.settings.bulletDiameter.description"}}</p>
+  </div>
+  <div class="weapon-setting">
+    <h4>{{localize "mythic.weaponSheet.settings.caseLength.field"}}</h4>
+    <input
+      name="system.settings.caseLength"
+      type="number"
+      data-dtype="Number"
+      value="{{system.settings.caseLength}}"
+      onfocus="this.select()"
+    />
+    <p>{{localize "mythic.weaponSheet.settings.caseLength.description"}}</p>
+  </div>
+  <div class="weapon-setting">
+    <h4>{{localize "mythic.weaponSheet.settings.singleUse.field"}}</h4>
+    <input
+      name="system.settings.singleUse"
+      type="checkbox"
+      {{checked system.settings.singleUse}}
+    />
+    <p>{{localize "mythic.weaponSheet.settings.singleUse.description"}}</p>
+  </div>
+</div>

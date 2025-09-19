@@ -1,0 +1,159 @@
+<section class="sheet-trainings">
+  <table>
+    <thead>
+      <tr>
+        <th colspan="4">
+          {{localize "mythic.characterTalents.trainings.factionTraining"}}
+          &nbsp;&nbsp;
+          <a class="postable-details" data-roll="factions">
+            <i class="clickable fas fa-dice-d20"></i>
+          </a>
+        </th>
+      </tr>
+      <tr>
+        {{#each config.trainings.factions as |value _|}}
+          <th>{{localize value}}</th>
+        {{/each}}
+        <th>{{localize "mythic.characterTalents.trainings.alienTech"}}</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        {{#each system.trainings.faction as |trained faction|}}
+          <td>
+            <input
+              name="system.trainings.faction.{{faction}}"
+              type="checkbox"
+              {{checked trained}}
+            />
+          </td>
+        {{/each}}
+        <td>
+          <input
+            name="system.trainings.alienTech"
+            type="checkbox"
+            {{checked system.trainings.alienTech}}
+          />
+        </td>
+      </tr>
+    </tbody>
+  </table>
+  <table>
+    <thead>
+      <tr>
+        <th colspan="5">
+          {{localize "mythic.characterTalents.trainings.abilities"}}
+        </th>
+      </tr>
+      <tr>
+        <th>{{localize "mythic.characterTalents.trainings.hth"}}</th>
+        <th>{{localize "mythic.characterTalents.trainings.mac"}}</th>
+        <th>{{localize "mythic.characterTalents.trainings.rapidReload"}}</th>
+        <th>{{localize "mythic.characterTalents.trainings.quickscope"}}</th>
+        <th>{{localize "mythic.characterTalents.trainings.unarmedCombatant"}}</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>
+          <input
+            name="system.trainings.weapons.hth"
+            type="checkbox"
+            {{checked system.trainings.weapons.hth}}
+          />
+        </td>
+        <td>
+          <input
+            name="system.trainings.weapons.mac"
+            type="checkbox"
+            {{#unless system.trainings.weapons.hth}}
+              disabled="true" aria-disabled="true"
+            {{/unless}}
+            {{checked system.trainings.weapons.mac}}
+          />
+        </td>
+        <td>
+          <input
+            name="system.trainings.weapons.rapidReload"
+            type="checkbox"
+            {{checked system.trainings.weapons.rapidReload}}
+          />
+        </td>
+        <td>
+          <input
+            name="system.trainings.weapons.quickscope"
+            type="checkbox"
+            {{checked system.trainings.weapons.quickscope}}
+          />
+        </td>
+        <td>
+          <input
+            name="system.trainings.weapons.unarmedCombatant"
+            type="checkbox"
+            {{checked system.trainings.weapons.unarmedCombatant}}
+          />
+        </td>
+      </tr>
+    </tbody>
+  </table>
+  <table>
+    <thead>
+      <tr>
+        <th colspan="3">
+          {{localize "mythic.characterTalents.trainings.equipmentTraining"}}
+          &nbsp;&nbsp;
+          <a class="postable-details" data-roll="equip-training">
+            <i class="clickable fas fa-dice-d20"></i>
+          </a>
+        </th>
+      </tr>
+      <tr>
+        <th>{{localize "mythic.characterTalents.trainings.equipmentGroup"}}</th>
+        <th>{{localize "mythic.characterTalents.trainings.included"}}</th>
+        <th>{{localize "mythic.characterTalents.trainings.trained"}}</th>
+      </tr>
+    </thead>
+    <tbody>
+      {{#each system.trainings.equipment as |trained group|}}
+        <tr>
+          <td>{{localize (concat "mythic.trainings.equipment." group)}}</td>
+          <td>{{localize (concat "mythic.trainings.examples." group)}}</td>
+          <td>
+            <input
+              name="system.trainings.equipment.{{group}}"
+              type="checkbox"
+              {{checked trained}}
+            />
+          </td>
+        </tr>
+      {{/each}}
+    </tbody>
+  </table>
+  {{#unless (eq actor.type "Flood")}}
+    <div class="languages">
+      <div>
+        <h2>
+          {{localize "mythic.characterTalents.trainings.languages"}}
+          &nbsp;&nbsp;
+          <a class="postable-details" data-roll="lang">
+            <i class="clickable fas fa-dice-d20"></i>
+          </a>
+        </h2>
+        <div>
+          {{#each system.trainings.languages}}
+            <span class="language clickable lang-remove" data-lang="{{this}}">
+              {{this}}
+            </span>
+          {{/each}}
+        </div>
+      </div>
+      <div class="language-edit">
+        <input id="lang-input" type="text" onfocus="this.select()"/>
+        <button class="lang-add">Add Language</button>
+        <span>
+          {{localize "mythic.characterTalents.trainings.removeLanguage"}}
+        </span>
+      </div>
+    </div>
+  {{/unless}}
+</section>

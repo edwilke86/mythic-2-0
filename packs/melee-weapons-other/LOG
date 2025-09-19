@@ -1,0 +1,7 @@
+2025/09/18-19:14:19.201 3fd0 Recovering log #133
+2025/09/18-19:14:19.206 3fd0 Delete type=0 #133
+2025/09/18-19:14:19.206 3fd0 Delete type=3 #132
+2025/09/19-11:25:33.238 6c04 Level-0 table #137: started
+2025/09/19-11:25:33.238 6c04 Level-0 table #137: 0 bytes OK
+2025/09/19-11:25:33.240 6c04 Delete type=0 #135
+2025/09/19-11:25:33.244 6c04 Manual compaction at level-0 from '!items!6UGzJGJ63ujPtRDD' @ 72057594037927935 : 1 .. '!items!uyxWghmAQ8hbCoIS' @ 0 : 0; will stop at (end)

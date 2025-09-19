@@ -1,0 +1,86 @@
+<div class="post-attack">
+  <h1 class="post-header">
+    <img alt="{{this.name}}" src="{{this.img}}"/>
+    {{this.name}}
+  </h1>
+  {{#each this.attacks as |attack|}}
+    <div>
+      <span class="outcome">
+        <p><b>{{attack.attackNumber}}</b></p>
+        <p><b>&vert;&vert;</b></p>
+        <p>
+          <b style="color:{{attack.color}}">{{{attack.roll}}}</b>
+          <b>vs&nbsp;{{../this.target}}:
+          </b>
+          {{#if attack.critical}}
+            Critical&nbsp;{{attack.outcome}}!
+          {{else}}
+            {{attack.degrees}}&nbsp;degrees&nbsp;of&nbsp;{{attack.outcome}}!
+          {{/if}}
+        </p>
+      </span>
+      {{#if (cond "||" (eq attack.outcome "success") attack.dmgResults)}}
+        <div class="damage-block">
+          {{#each attack.dmgResults as |dmg|}}
+            <p>
+              <i class="fas fa-long-arrow-alt-right"></i>
+              {{{dmg.damageRoll}}}&nbsp;{{localize "mythic.chat.attack.pierce"}}&nbsp;{{attack.piercing}}
+              {{#if (eq attack.outcome "success")}}
+                :&nbsp;{{attack.location}}
+              {{else}}
+                :&nbsp;
+                <span
+                  class="chat-link scatter"
+                  data-scatter="{{attack.scatter}}"
+                >
+                  {{localize "mythic.chat.scatter.title"}}!
+                </span>
+              {{/if}}
+              {{#if dmg.doesSpecialDamage}}
+                <i
+                  class="fas fa-bullseye"
+                  title="{{localize "mythic.chat.attack.specialDamage"}}"
+                ></i>
+              {{/if}}
+            </p>
+          {{/each}}
+        </div>
+      {{/if}}
+    </div>
+  {{/each}}
+  <aside class="special">
+    <span class="special-damage">
+      {{#each this.specials as |formula name|}}
+        <p>
+          <span
+            class="special-rule-dmg"
+            data-rule="{{name}}"
+            data-actor_id="{{../this.actorId}}"
+            {{#with (lookup ../this.weaponData.ammoList ../this.weaponData.currentAmmo)}}
+              {{#with (lookup this.special name)}}
+                data-formula="{{this.value}}"
+              {{/with}}
+            {{/with}}
+          >
+            <b class="chat-link">
+              {{localize (concat "mythic.weaponSheet.specialRules." name)}}
+            </b>
+          </span>
+          :&nbsp;[[{{formula}}]]
+        </p>
+      {{/each}}
+    </span>
+    {{#with (lookup weaponData.ammoList weaponData.currentAmmo)}}
+      {{#each this.special as |special name|}}
+        {{#if special.has}}
+          <span class="special-rule">
+            {{localize (concat "mythic.weaponSheet.specialRules." name)}}
+            {{#unless (eq name "cauterize")}}
+              {{#if special.value}}&nbsp;({{special.value}}){{/if}}
+            {{/unless}}
+          </span>
+        {{/if}}
+      {{/each}}
+    {{/with}}
+  </aside>
+</div>

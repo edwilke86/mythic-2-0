@@ -1,0 +1,159 @@
+<div class="weapon-details">
+  <p>{{localize "mythic.armorSheet.details.variant"}}</p>
+  <input name="system.variant" type="text" value="{{system.variant}}"/>
+  <p>{{localize "mythic.armorSheet.details.faction"}}</p>
+  <input name="system.faction" type="text" value="{{system.faction}}"/>
+  <p>{{localize "mythic.armorSheet.details.size"}}</p>
+  <select name="system.size">
+    {{selectOptions config.size selected=system.size localize=true}}
+  </select>
+  <p>{{localize "mythic.armorSheet.details.training"}}</p>
+  <select name="system.trainings.faction">
+    {{selectOptions config.trainings.factions selected=system.trainings.faction localize=true}}
+  </select>
+</div>
+{{!-- Armor Basics --}}
+<div class="item-tables">
+  <table>
+    <thead>
+      <tr>
+        <th>{{localize "mythic.armorSheet.details.weight"}}</th>
+        <th>{{localize "mythic.armorSheet.details.price"}}</th>
+        <th>{{localize "mythic.armorSheet.details.material"}}</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>
+          <input
+            name="system.weight.each"
+            type="number"
+            data-dtype="Number"
+            value="{{system.weight.each}}"
+            onfocus="this.select()"
+          />
+        </td>
+        <td>
+          <input
+            name="system.price.base"
+            type="number"
+            data-dtype="Number"
+            value="{{system.price.base}}"
+            onfocus="this.select()"
+          />
+        </td>
+        <td>
+          <input
+            name="system.material"
+            type="text"
+            value="{{system.material}}"
+            onfocus="this.select()"
+          />
+        </td>
+      </tr>
+    </tbody>
+    <thead>
+      <tr>
+        <th>{{localize "mythic.armorSheet.details.selfSupported"}}</th>
+        <th>{{localize "mythic.armorSheet.details.hasShields"}}</th>
+        <th>{{localize "mythic.armorSheet.details.hasStats"}}</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>
+          <input
+            name="system.weight.selfSupported"
+            type="checkbox"
+            {{checked system.weight.selfSupported}}
+          />
+        </td>
+        <td>
+          <input
+            name="system.shields.has"
+            type="checkbox"
+            {{checked system.shields.has}}
+          />
+        </td>
+        <td>
+          <input
+            name="system.characteristics.has"
+            type="checkbox"
+            {{checked system.characteristics.has}}
+          />
+        </td>
+      </tr>
+    </tbody>
+  </table>
+  {{!-- Armor Locations --}}
+  <table class="armor-locations">
+    <thead>
+      <tr>
+        <th colspan="7">{{localize "mythic.armorSheet.locations.label"}}</th>
+      </tr>
+      <tr>
+        <th>{{localize "mythic.armorSheet.source.label"}}</th>
+        {{#each system.protection as |_ loc|}}
+          <th>{{localize (concat "mythic.armorSheet.locations." loc)}}</th>
+        {{/each}}
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>{{localize "mythic.armorSheet.source.armor"}}</td>
+        {{#each system.protection as |values loc|}}
+          <td>
+            <input
+              name="system.protection.{{loc}}.armor"
+              type="number"
+              data-dtype="Number"
+              value="{{values.armor}}"
+              onfocus="this.select()"
+            />
+          </td>
+        {{/each}}
+      </tr>
+      <tr>
+        <td>{{localize "mythic.armorSheet.source.variant"}}</td>
+        {{#each system.protection as |values loc|}}
+          <td>
+            <input
+              name="system.protection.{{loc}}.variant"
+              type="number"
+              data-dtype="Number"
+              value="{{values.variant}}"
+              onfocus="this.select()"
+            />
+          </td>
+        {{/each}}
+      </tr>
+      <tr>
+        <td>{{localize "mythic.armorSheet.source.other"}}</td>
+        {{#each system.protection as |values loc|}}
+          <td>
+            <input
+              name="system.protection.{{loc}}.other"
+              type="number"
+              data-dtype="Number"
+              value="{{values.other}}"
+              onfocus="this.select()"
+            />
+          </td>
+        {{/each}}
+      </tr>
+    </tbody>
+    <thead>
+      <tr>
+        <th>{{localize "mythic.armorSheet.total"}}</th>
+        {{#each system.protection as |values|}}
+          <th>{{values.total}}</th>
+        {{/each}}
+      </tr>
+    </thead>
+  </table>
+  {{!-- Shields --}}
+  {{> "systems/mythic/templates/partials/shields.hbs" system.shields}}
+  {{!-- Characteristic Adjustments --}}
+  {{> "systems/mythic/templates/partials/characteristics.hbs" system.characteristics}}
+  <div></div>
+</div>

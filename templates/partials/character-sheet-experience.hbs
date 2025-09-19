@@ -1,0 +1,86 @@
+<div class="sheet-content">
+  <div class="exp-top">
+    <table class="exp-table">
+      <thead>
+        <tr>
+          <th style="width:42px">
+            {{localize "mythic.characterStatBlock.experience.tier"}}
+          </th>
+          <th style="width:370px">
+            {{localize "mythic.characterStatBlock.experience.total"}}
+          </th>
+          <th style="width:125px">
+            {{localize "mythic.characterStatBlock.experience.spent"}}
+          </th>
+          <th style="width:125px">
+            {{localize "mythic.characterStatBlock.experience.current"}}
+          </th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><b>{{system.experience.tier}}</b></td>
+          <td>
+            <div class="exp-total">
+              <b>{{localnum system.experience.total}}</b>
+              <input
+                id="exp-total-value"
+                class="exp-submit"
+                type="number"
+                data-dtype="Number"
+              />
+              <button class="exp-apply">
+                {{localize "mythic.characterStatBlock.experience.apply"}}
+              </button>
+            </div>
+          </td>
+          <td><b>{{localnum system.experience.spent}}</b></td>
+          <td>
+            <b style="color:{{system.experience.color}}">
+              {{localnum system.experience.current}}
+            </b>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <button class="exp-create">
+      {{localize "mythic.characterStatBlock.experience.purchase"}}&nbsp;&nbsp;&nbsp;<i class="fas fa-plus"></i>
+    </button>
+  </div>
+  <div class="exp-bottom">
+    <div class="exp-notes">
+      <h2>{{localize "mythic.characterStatBlock.experience.notes"}}</h2>
+      <textarea
+        name="system.experience.notes"
+        placeholder="{{localize "mythic.characterStatBlock.experience.expNotes"}}"
+      >{{system.experience.notes}}</textarea>
+    </div>
+    <div class="exp-purchases">
+      {{#each system.experience.purchases as |purchase|}}
+        <div class="exp-purchase">
+          <input
+            class="exp-edit"
+            data-field="name"
+            data-index="{{purchase.index}}"
+            type="text"
+            placeholder="{{localize "mythic.characterStatBlock.experience.ability"}}"
+            value="{{purchase.name}}"
+          />
+          <input
+            class="exp-edit"
+            data-field="price"
+            data-index="{{purchase.index}}"
+            type="number"
+            placeholder="{{localize "mythic.characterStatBlock.experience.price"}}"
+            value="{{purchase.price}}"
+          />
+          <a class="exp-delete" data-index="{{purchase.index}}">
+            <i class="clickable fas fa-trash"></i>
+          </a>
+        </div>
+      {{else}}
+        {{{localize "mythic.characterStatBlock.experience.empty"}}}
+      {{/each}}
+    </div>
+  </div>
+</div>

@@ -1,0 +1,1037 @@
+{
+    "mythic": {
+        "ammoGroups": {
+            "none": "None",
+            "std": "Standard",
+            "shotgun": "Shotgun",
+            "flamethrower": "Flamethrower",
+            "cryosprayer": "Cryosprayer",
+            "sniper": "14.5x114mm",
+            "grenade": "40mm Grenade",
+            "mrc": "Missiles & Rockets",
+            "bruteShot": "Brute Shot"
+        },
+        "characterDetails": {
+            "rank": "Rank",
+            "name": "Name",
+            "faction": "Faction",
+            "soldierType": "Soldier Type",
+            "race": "Race",
+            "specialization": "Specialization",
+            "upbringing": "Upbringing",
+            "environment": "Environment",
+            "lifestyle": "Lifestyle",
+            "height": "Height (cm)",
+            "weight": "Weight (kg)",
+            "age": "Age",
+            "gender": "Gender",
+            "swarm": "Swarm"
+        },
+        "vehicleDetails": {
+            "name": "Name",
+            "faction": "Faction",
+            "designation": "Designation",
+            "variant": "Variant",
+            "length": "Length (m)",
+            "width": "Width (m)",
+            "height": "Height (m)",
+            "weight": "Weight (t)",
+            "price": "Cost (cR)",
+            "experience": "Defeat EXP"
+        },
+        "characteristics": {
+            "str": "Strength",
+            "tou": "Toughness",
+            "agi": "Agility",
+            "wfr": "Warfare Range",
+            "wfm": "Warfare Melee",
+            "int": "Intellect",
+            "per": "Perception",
+            "crg": "Courage",
+            "cha": "Charisma",
+            "ldr": "Leadership"
+        },
+        "characterNav": {
+            "summary": "Summary",
+            "talents": {
+                "label": "Talents",
+                "abilities": "Abilities & Traits",
+                "skills": "Skills & Educations",
+                "trainings": "Trainings"
+            },
+            "inventory": "Inventory",
+            "cargo": "Cargo",
+            "medical": "Medical",
+            "experience": "Experience",
+            "biography": "Biography",
+            "notes": "Notes",
+            "settings": "Stats"
+        },
+        "characterSettings": {
+            "total": "Total",
+            "other": "Other",
+            "bestiary": {
+                "difficultyLabel": "Difficulty Settings",
+                "normalOnly": "Single Difficulty?",
+                "advancesMythics": "Advances Mythic Stats?",
+                "expPayoutLabel": "Defeat Experience Payout Settings",
+                "swarm": "Swarm Settings",
+                "total": "Total",
+                "base": "Base",
+                "multiplier": "Multiplier",
+                "modifier": "Modifier",
+                "kit": "Kit"
+            },
+            "characteristics": {
+              "charLabel": "Characteristics Settings",
+              "mythicsLabel": "Mythic Characteristics Settings",
+              "chars": "Characteristics",
+              "mythics": "Mythics",
+              "source": "Source",
+              "base": "Base",
+              "soldierType": "Soldier Type",
+              "creationPoints": "Creation Points",
+              "background": "Background",
+              "equipment": "Equipment",
+              "advancements": "Advancements",
+              "medical": "Medical",
+              "penalty": "Penalties",
+              "difficulty": "Difficulty",
+              "charNotes": "Notes about characteristics.",
+              "mythicsNotes": "Notes about Mythic characteristics."
+            },
+            "carry": {
+                "label": "Carrying Capacity Settings",
+                "doubleStr": "STR &times;2?",
+                "doubleTou": "TOU &times;2?",
+                "strongBack": "Strong Back?",
+                "strongman": "Strongman?",
+                "imposing": "Imposing?",
+                "mod": "Modifier"
+            },
+            "defense": {
+                "label": "Defense Settings",
+                "enduring": "Fatigue Ignored",
+                "naturalArmor": "Natural Armor"
+            },
+            "initiative": {
+                "label": "Initiative Settings",
+                "battleMind": "Battle Mind?",
+                "fastFoot": "Fast Foot?",
+                "grandEntrance": "Grand Entrance?"
+            },
+            "luck": {
+                "label": "Luck Settings",
+                "starting": "Starting",
+                "advancements": "Advancements",
+                "difficulty": "Difficulty",
+                "burnt": "Burnt"
+            },
+            "movement": {
+                "label": "Movement Settings",
+                "agiBonusRunCharge": "AGI Bonus for Run/Charge",
+                "jumpMultiplier": "Jump Multiplier",
+                "leapAgiBonus": "Leap AGI Mod Bonus",
+                "leapMultiplier": "Leap Multiplier",
+                "rush": "Rush?",
+                "blur": "Blur?"
+            },
+            "supportPoints": {
+                "label": "Support Points Settings",
+                "rank": "Rank"
+            },
+            "wounds": {
+                "label": "Wounds Settings",
+                "doubleTou": "TOU &times;2?",
+                "aiDegen": "AI Destabilizations",
+                "advancements": "Advancements",
+                "difficulty": "Difficulty",
+                "total": "Total Wounds",
+                "base": "Base Wounds",
+                "swarm": "Swarm",
+                "mod": "Modifier"
+            },
+            "education": {
+              "label": "Education Settings",
+              "total": "Total",
+              "mult": "INT Multiplier",
+              "mod": "Modifier",
+              "unlimited": "Unlimited?"
+            },
+            "perceptiveRange": {
+              "label": "Perceptive Range Settings",
+              "total": "Total",
+              "base": "Base",
+              "mod": "Modifier",
+              "vigil": "Vigil?"
+            }
+        },
+        "characterEducations": {
+            "title": "Educations",
+            "name": "Name",
+            "details": "Details",
+            "skill": "Skill",
+            "training": "Training",
+            "mods": "Modifiers",
+            "roll": "Roll",
+            "empty": "No Educations have been added yet.",
+            "notes": "Write education notes here."
+        },
+        "characterInventory": {
+            "bars": {},
+            "name": "Name",
+            "carried": "Carried",
+            "equipped": "Equipped",
+            "quantity": "Quantity",
+            "selfSupported": "Self-Supporting?",
+            "felt": "Felt Weight",
+            "total": "Total Weight",
+            "overencumbered": "OVER ENCUMBERED",
+            "weapon": {
+                "label": "Weapons",
+                "empty": "No weapons have been added yet."
+            },
+            "armor": {
+                "label": "Armor",
+                "empty": "No armors have been added yet."
+            },
+            "equipment": {
+                "label": "Equipment",
+                "empty": "No equipment has been added yet.",
+                "notes": "Write equipment notes here."
+            },
+            "characterTotal": "Character Total Weight",
+            "equipmentNotes": "Write equipment notes here.",
+            "heard": "-10 STEALTH"
+        },
+        "characterSkills": {
+            "skillsTitle": "Skills",
+            "name": "Name",
+            "difficulty": "Difficulty",
+            "type": "Type",
+            "characteristic": "Characteristic",
+            "training": "Training",
+            "mods": "Modifiers",
+            "roll": "Roll",
+            "skillNotes": "Write skill notes here."
+        },
+        "characterStatBlock": {
+            "mythics": "Mythic Characteristics",
+            "movement": {
+                "title": "Character Movement",
+                "half": "Half",
+                "full": "Full",
+                "charge": "Charge",
+                "run": "Run",
+                "sprint": "Sprint",
+                "jump": "Jump",
+                "leap": "Leap"
+            },
+            "capacity": {
+                "title": "Carrying Capacity",
+                "carry": "Carry",
+                "lift": "Lift",
+                "push": "Push"
+            },
+            "physical": {
+                "wounds": "Wounds",
+                "fatigue": "Fatigue",
+                "luck": "Luck",
+                "support": "Support Points",
+                "damageResistance": "Damage Resistance (Armor Value)",
+                "shields": "Energy Shields",
+                "current": "Current",
+                "max": "Max",
+                "delay": "Delay",
+                "charge": "Charge",
+                "head": "Head",
+                "chest": "Chest",
+                "arms": {
+                    "left": "Left Arm",
+                    "right": "Right Arm"
+                },
+                "legs": {
+                    "left": "Left Leg",
+                    "right": "Right Leg"
+                }
+            },
+            "experience": {
+                "label": "Experience",
+                "payout": "Defeat Experience Payout",
+                "apply": "Apply",
+                "purchase": "Purchase",
+                "tier": "Tier",
+                "total": "Total",
+                "spent": "Spent",
+                "current": "Current",
+                "base": "Base",
+                "multiplier": "Multiplier",
+                "kit": "Kit",
+                "notes": "Experience Notes",
+                "expNotes": "Write experience notes here.",
+                "ability": "Purchased Ability",
+                "price": "Cost",
+                "err": "The provided price could not be parsed. Please enter a whole number.",
+                "empty": "<p>No experience purchases have been made yet.</p><p>You can log any purchases you make with starting or gained experience here.</p><p>Click the Purchase button above to add an experience purchase.</p>"
+            }
+        },
+        "characterTalents": {
+            "abilities": {
+                "labels": {
+                    "abilities": "Abilities",
+                    "racials": "Racial Abilities",
+                    "traits": "Traits",
+                    "augmentations": "Augmentations"
+                },
+                "name": "Name",
+                "summary": "Summary",
+                "cost": "EXP Cost",
+                "notes": "Write Ability, Trait, and Augmentation notes here.",
+                "empty": {
+                    "ability": "No Abilities have been added yet.",
+                    "augmentation": "No Augmentations have been added yet.",
+                    "trait": "No Traits have been added yet.",
+                    "racial": "No Racial Abilities have been added yet."
+                },
+                "type": {
+                    "ability": "Ability",
+                    "trait": "Trait",
+                    "augmentation": "Augmentation",
+                    "racial": "Racial Ability"
+                }
+            },
+            "trainings": {
+                "factionTraining": "Faction Training",
+                "equipmentTraining": "Equipment Training",
+                "equipmentGroup": "Equipment Group",
+                "included": "Included Weapons",
+                "trained": "Trained",
+                "alienTech": "Alien Tech?",
+                "abilities": "Weapon Abilities",
+                "hth": "Hand to Hand Basic?",
+                "mac": "Modern Army Combative?",
+                "rapidReload": "Rapid Reload?",
+                "quickscope": "Quickscope?",
+                "unarmedCombatant": "Unarmed Combatant?",
+                "languages": "Languages",
+                "addLanguage": "Add Language",
+                "removeLanguage": "Click languages to remove them.",
+                "noLang": "No languages exist by that name for this character.",
+                "emptyLang": "Please enter a language.",
+                "hasLang": "This character already knows that language."
+            }
+        },
+        "characterWeaponSummary": {
+            "title": "Weapons",
+            "initiative": "Initiative",
+            "name": "Name",
+            "fireMode": "Fire Mode",
+            "range": "Range",
+            "mag": "Magazine",
+            "carried": "carried",
+            "target": "Target",
+            "one": "One",
+            "half": "Half",
+            "full": "Full",
+            "empty": "No weapons have been added yet.",
+            "unequipped": "No weapons have been equipped yet."
+        },
+        "characterShieldSummary": {
+            "title": "Shields",
+            "name": "Name (Item Type)",
+            "integrity": "Integrity",
+            "recharge": "Recharge Rate",
+            "delay": "Delay",
+            "empty": "No shield-granting items have been added yet.",
+            "unequipped": "No shield-granting items have been equipped yet."
+        },
+        "chat": {
+            "actions": {
+                "cancel": "Cancel",
+                "roll": "Roll"
+            },
+            "armor": {
+                "flavor": "Armor"
+            },
+            "attack": {
+                "title": "Attack",
+                "pierce": "Pierce",
+                "specialDamage": "Special Damage"
+            },
+            "error": {
+                "nan": "Invalid entry: please enter a whole number.",
+                "parseFailure": "The provided roll modifiers could not be parsed. Please try again, entering only whole numbers, the '+' symbol, and the '-' symbol.",
+                "noNeedToReload": "There's no need to reload - your magazine is already full!",
+                "lastMag": "Last mag!",
+                "outOfMags": "You're out of magazines for this weapon.",
+                "ammoPoolEmpty": "Your ammo pool is empty!",
+                "poolDownToOneMag": "You have one mag or less worth of ammo remaining in your ammo pool!",
+                "reloadEmptiesPool": "Your ammo pool has been depleted.",
+                "unrecognizedGrip": "Unrecognized grip value.",
+                "distancefromTargetDefaulted": "The distance from target value provided is invalid. No range values applied to attack.",
+                "targetOutOfRange": "Target is out of range for this weapon.",
+                "unknownCrewRole": "The provided vehicle crew role is unknown.",
+                "unknownActor": "Cannot find Actor for provided Actor ID.",
+                "noVehicleAsCrew": "The provided Actor ID belongs to a Vehicle - cannot assign vehicle role to a Vehicle.",
+                "vehicleInitiative": "Vehicles cannot be added to the turn tracker."
+            },
+            "education": {
+                "flavor": "Education",
+                "empty": "This Education is not linked to any Skills."
+            },
+            "educations": {
+                "flavor": "Educations",
+                "empty": "This character has no Educations."
+            },
+            "equip-training": {
+                "flavor": "Equipment Trainings",
+                "empty": "This character has no equipment trainings."
+            },
+            "equipment": {
+                "flavor": "Equipment"
+            },
+            "evade": "Batched Evasions",
+            "parry": "Batched Parries",
+            "factions": {
+                "flavor": "Trained Factions",
+                "faction": "Faction",
+                "isTrained": "Is Trained"
+            },
+            "lang": {
+                "flavor": "Known Languages",
+                "empty": "This character speaks no languages."
+            },
+            "options": {
+                "circumstance": "Circumstance Modifier",
+                "attackBonus": "To-Hit",
+                "damageBonus": "Damage",
+                "targetVehicle": "Target is a Vehicle?",
+                "dof": "Degrees of Failure",
+                "distance": "Distance from Target (meters)",
+                "isZeroG": "Combat in Zero Gravity?",
+                "times": "How many tests do you want to make?",
+                "penalty": "What is the stacking penalty?",
+                "hits": "How many successful hits?"
+            },
+            "scatter": {
+                "title": "Scatter"
+            },
+            "special": {
+                "title": "Roll Special Rule Damage",
+                "hits": "Hits",
+                "cryo": "Rolling damage for a Cryo attack!",
+                "flame": "Rolling damage for a Flame attack!",
+                "needle": "Rolling damage for a Needle Supercombine!"
+            },
+            "test": "Test",
+            "vehicle": {
+              "doom": "Doomed Vehicle Detonation",
+              "splatter": "Splatter Attack",
+              "trample": "Trample Attack",
+              "wreck": "Vehicle Wreck"
+            },
+            "weapon": {
+                "flavor": "Weapon"
+            }
+        },
+        "combat": {
+            "error": {
+                "missingInit": "No initiative could be found for this Actor."
+            }
+        },
+        "difficulty": {
+            "easy": "Easy",
+            "normal": "Normal",
+            "heroic": "Heroic",
+            "legendary": "Legendary",
+            "nemesis": "Nemesis"
+        },
+        "weaponGroups": {
+            "ranged": "Ranged",
+            "melee": "Melee",
+            "thrown": "Thrown"
+        },
+        "abilitySheet": {
+            "name": "Name",
+            "summary": "Summary",
+            "prerequisite": "Prerequisites",
+            "cost": "EXP Cost",
+            "type": "Type",
+            "newItem": "New Ability"
+        },
+        "armorSheet": {
+            "name": "Name",
+            "nav": {
+                "basic": "Basic Info",
+                "details": "Details",
+                "variant": "Variant",
+                "mods": "Modifications",
+                "notes": "Notes"
+            },
+            "details": {
+                "variant": "Variant",
+                "faction": "Faction",
+                "size": "Size",
+                "training": "Faction Training",
+                "price": "Cost (cR)",
+                "material": "Material",
+                "weight": "Weight (kg)",
+                "selfSupported": "Self-Supporting?",
+                "hasShields": "Shields?",
+                "hasStats": "Characteristics?",
+                "chatSelfSupported": "This armor supports its own weight."
+            },
+            "locations": {
+                "label": "Armor Locations",
+                "head": "Head",
+                "chest": "Chest",
+                "leftArm": "L. Arm",
+                "rightArm": "R. Arm",
+                "leftLeg": "L. Leg",
+                "rightLeg": "R. Leg"
+            },
+            "characteristics": "Characteristic Adjustments",
+            "mythic": "Mythic",
+            "source": {
+                "label": "Source",
+                "armor": "Armor",
+                "variant": "Variant",
+                "other": "Other"
+            },
+            "total": "Total",
+            "hardpoints": "Hardpoints",
+            "notes": {
+                "armor": "Armor Details",
+                "variant": "Variant Details",
+                "other": "Notes"
+            },
+            "newItem": "New Armor"
+        },
+        "educationSheet": {
+            "name": "Name",
+            "details": "Details",
+            "cost": "EXP Cost",
+            "difficulty": "Difficulty",
+            "difficulties": {
+                "basic": "Basic",
+                "adv": "Advanced"
+            },
+            "type": "Type",
+            "types": {
+                "piloting": "Piloting",
+                "engineer": "Engineer",
+                "space": "Space",
+                "cultural": "Cultural",
+                "computer": "Computer",
+                "biological": "Biological",
+                "military": "Military",
+                "restricted": "Restricted",
+                "dimensional": "Dimensional"
+            },
+            "skills": "Applicable Skills",
+            "newItem": "New Education"
+        },
+        "equipmentSheet": {
+            "name": "Name",
+            "nav": {
+                "details": "Details",
+                "notes": "Notes"
+            },
+            "details": "Details",
+            "faction": "Faction",
+            "price": "Cost (cR)",
+            "weight": "Weight (kg)",
+            "selfSupported": "Self-Supporting?",
+            "hasShields": "Shields?",
+            "hasStats": "Characteristics?",
+            "notes": "Notes",
+            "newItem": "New Equipment"
+        },
+        "skillSheet": {
+            "stats": "Characteristics",
+            "difficulty": "Difficulty",
+            "difficulties": {
+                "basic": "Basic",
+                "adv": "Advanced"
+            },
+            "type": "Type",
+            "types": {
+                "social": "Social",
+                "move": "Movement",
+                "field": "Fieldcraft"
+            },
+            "mod": "Modifier",
+            "cost": "EXP Cost",
+            "trained": "Trained"
+        },
+        "skillNames": {
+            "appeal": "Appeal",
+            "athletics": "Athletics",
+            "camouflage": "Camouflage",
+            "command": "Command",
+            "cryptography": "Cryptography",
+            "deception": "Deception",
+            "demolition": "Demolition",
+            "evasion": "Evasion",
+            "gambling": "Gambling",
+            "interrogation": "Interrogation",
+            "intimidation": "Intimidation",
+            "investigation": "Investigation",
+            "medHuman": "Medication (Human)",
+            "medCovenant": "Medication (Covenant)",
+            "medXenophile": "Medication (Xenophile)",
+            "navGroundAir": "Navigation (Ground/Air)",
+            "navSpace": "Navigation (Space)",
+            "negotiation": "Negotiation",
+            "parry": "Parry",
+            "pilotGround": "Pilot (Ground)",
+            "pilotAir": "Pilot (Air)",
+            "pilotSpace": "Pilot (Space)",
+            "security": "Security",
+            "stunting": "Stunting",
+            "survival": "Survival",
+            "techHuman": "Technology (Human)",
+            "techCovenant": "Technology (Covenant)",
+            "techForerunner": "Technology (Forerunner)"
+        },
+        "skillTraining": {
+            "none": "--",
+            "trained": "Trained",
+            "plus10": "+10",
+            "plus20": "+20"
+        },
+        "educationTraining": {
+            "none": "--",
+            "plus5": "+5",
+            "plus10": "+10"
+        },
+        "shields": {
+            "label": "Shields",
+            "integrity": "Integrity",
+            "recharge": "Recharge",
+            "delay": "Delay",
+            "total": "Total",
+            "source": {
+              "item": "Item",
+              "variant": "Variant",
+              "other": "Other"
+            }
+        },
+        "sizes": {
+            "mini": "Mini",
+            "small": "Small",
+            "normal": "Normal",
+            "large": "Large",
+            "huge": "Huge",
+            "hulking": "Hulking",
+            "giant": "Giant",
+            "immense": "Immense",
+            "massive": "Massive",
+            "great": "Great",
+            "monumental": "Monumental",
+            "colossal": "Colossal",
+            "vast": "Vast"
+        },
+        "vehicleSheet": {
+            "core": {
+                "current": "Current",
+                "max": "Max"
+            },
+            "armor": {
+                "label": "Armor",
+                "front": "Front",
+                "back": "Back",
+                "side": "Side",
+                "top": "Top",
+                "bottom": "Bottom"
+            },
+            "breakpoints": {
+                "label": "Breakpoints",
+                "wep": "WEP",
+                "mob": "MOB",
+                "eng": "ENG",
+                "op": "OP",
+                "hull": "HULL"
+            },
+            "cargo": {
+                "label": "Cargo",
+                "empty": "No cargo has been added yet.",
+                "notes": "Write cargo notes here."
+            },
+            "crew": {
+                "label": "Crew and Complement",
+                "operators": {
+                    "label": "Operators",
+                    "empty": "No operator roles have been defined."
+                },
+                "gunners": {
+                    "label": "Gunners",
+                    "empty": "No gunner roles have been defined."
+                },
+                "complement": {
+                    "label": "Complement",
+                    "empty": "No complement roles have been defined."
+                },
+                "none": "This vehicle has no roles defined.",
+                "empty": "unassigned",
+                "notes": {
+                    "label": "Notes",
+                    "notes": "Write crew and complement notes here."
+                }
+            },
+            "doom": {
+                "tier_0": "The Vehicle is operational.",
+                "tier_1": "The Vehicle has entered a doomed state.",
+                "tier_2": "The Vehicle has entered a doomed state.",
+                "tier_3": "A Character within the Vehicle takes the Damage of Attacks, reduced by half of the current Armor of the Vehicle.",
+                "tier_4": "A Character within the Vehicle takes the full Damage of Attacks.",
+                "tier_5": "The Vehicle is made into a useless husk of armor and components. The Vehicle cannot move and any weapon that needs an engine to move can no longer turn and aim.",
+                "tier_6": "The Vehicle catches fire and the Characters inside will take Flame (2) each Round until they escape.",
+                "tier_7": "The Vehicle catches fire and the Characters inside will take Flame (2) each Round until they escape. The Characters have 4 Rounds to escape the Vehicle before it detonates.",
+                "tier_8": "The Vehicle catches fire and the Characters inside will take Flame (2) each Round until they escape. The Characters have 2 Rounds to escape before the Vehicle fully detonates.",
+                "tier_9": "The Vehicle instantly detonates with no chance of escaping."
+            },
+            "movement": {
+                "label": "Movement",
+                "accelerate": "Accelerate",
+                "brake": "Brake",
+                "speed": "Current Speed",
+                "topSpeed": "Top Speed",
+                "maneuver": "Maneuver",
+                "jump": "Jump",
+                "leap": "Leap"
+            },
+            "points": {
+                "label": "Size and Weapon Points",
+                "size": "Size",
+                "weapon": "Weapon"
+            },
+            "propulsion": {
+                "label": "Propulsion",
+                "type": "Type",
+                "intact": "Intact",
+                "total": "Total",
+                "none": "Stationary",
+                "legs": "Legs",
+                "thrusters": "Thrusters",
+                "treads": "Treads",
+                "wheels": "Wheels"
+            },
+            "special": {
+                "label": "Special Rules",
+                "allTerrain": "All-Terrain",
+                "antiGrav": "Anti-Gravitational",
+                "autoloader": "Autoloader",
+                "boost": "Boost",
+                "continuousTrack": "Continuous Track",
+                "enclosedTop": "Enclosed Top",
+                "heavyPlating": "Heavy Plating",
+                "neuralInterface": "Neural Interface",
+                "openTop": "Open Top",
+                "slipspace": "Slipspace",
+                "walkerStomp": "Walker Stomp"
+            },
+            "stationary": "Stationary Turret Stats",
+            "automated": "Automated",
+            "types": {
+                "ground": "Ground",
+                "air": "Air",
+                "space": "Space"
+            },
+            "walkerStats": {
+                "label": "Walker Stats",
+                "mythicStr": "Mythic STR",
+                "mythicAgi": "Mythic AGI"
+            }
+        },
+        "weaponSheet": {
+            "name": "Name",
+            "tagsLabel": "Weapon Tags",
+            "groups": "Weapon Group",
+            "fireMode": {
+                "label": "Fire Modes",
+                "auto": "Automatic",
+                "burst": "Burst",
+                "charge": "Charge",
+                "drawback": "Drawback",
+                "flintlock": "Flintlock",
+                "pump": "Pump Action",
+                "semi": "Semi-Auto",
+                "sustained": "Sustained"
+            },
+            "grips": {
+                "solid": "Solid",
+                "slight": "Slight",
+                "partial": "Partial",
+                "sloppy": "Sloppy"
+            },
+            "nav": {
+                "basic": "Basic Info",
+                "ammo": "Special Ammo",
+                "mods": "Modifications",
+                "notes": "Notes",
+                "settings": "Settings"
+            },
+            "stats": {
+                "label": "Weapon Stats",
+                "damageRoll": "Damage Roll",
+                "baseDamage": "Base Damage",
+                "piercing": "Piercing",
+                "magazine": "Mag. Cap.",
+                "magsCarried": "Mags Carried",
+                "roundsCarried": "Rounds Carried",
+                "range": "Range",
+                "reach": "Reach",
+                "reachBonus": "Reach Bonus",
+                "extraMelee": "Extra Attacks",
+                "rangeBonus": "Range Bonus",
+                "grip": "Grip",
+                "ammo": "Ammunition",
+                "ammoGroup": "Sp. Ammo Group",
+                "price": "Cost (cR)",
+                "reload": "Reload",
+                "attackBonus": "To-Hit Bonus",
+                "type": "Type",
+                "weight": "Weight (kg)",
+                "desc": "Write weapon description here.",
+                "nickname": "Nickname",
+                "faction": "Faction",
+                "factionTraining": "Faction Training",
+                "equipmentTraining": "Equipment Training",
+                "critsOn": "Crits On",
+                "scopeMagnification": "Scope Mag."
+            },
+            "specialRules": {
+                "label": "Weapon Special Rules",
+                "acid": "Acid",
+                "blast": "Blast",
+                "cauterize": "Cauterize",
+                "charge": "Charge",
+                "cryo": "Cryo",
+                "diceMinimum": "Dice Minimum",
+                "electrified": "Electrified",
+                "emp": "EMP",
+                "flame": "Flame",
+                "flashbang": "Flashbang",
+                "gravimetricPulse": "Gravimetric Pulse",
+                "gravity": "Gravity",
+                "hardlight": "Hard Light",
+                "headshot": "Headshot",
+                "homing": "Homing",
+                "kill": "Kill",
+                "kinetic": "Kinetic",
+                "linked": "Linked",
+                "longBarrel": "Long Barrel",
+                "needle": "Needle",
+                "nonlethal": "Nonlethal",
+                "overheat": "Overheat",
+                "penetrating": "Penetrating",
+                "rechargeRate": "Recharge Rate",
+                "singleLoading": "Single Loading",
+                "slow": "Slow",
+                "smoke": "Smoke",
+                "spike": "Spike",
+                "spin": "Spin",
+                "spread": "Spread",
+                "sticky": "Sticky",
+                "stun": "Stun",
+                "tearGas": "Tear Gas",
+                "tranquilize": "Tranquilize",
+                "vehicleLock": "Vehicle Lock"
+            },
+            "settings": {
+                "hasShields": "Shields?",
+                "hasStats": "Characteristics?",
+                "context": {
+                    "blurb": "The context for these fields can be found here",
+                    "linkText": "100DOS and Mythic Development Tools",
+                    "link": "https://docs.google.com/spreadsheets/d/1e5gepoZg_IZvupVw-rCKNMz42xMxGlF--oJluaa9Ljo/edit?usp=sharing"
+                },
+                "firearmType": {
+                    "field": "Firearm Type",
+                    "firearms": "Firearms",
+                    "cannons": "Cannons",
+                    "shotguns": "Shotguns"
+                },
+                "firearmTypeDescriptions": {
+                    "firearms": "Firearms are the standard setting and allow up to 20x200mm in size. These cover pistols, SMGs, Rifles, Snipers, etc.",
+                    "cannons": "Cannons are the largest and cover autocannons, cannons, and artillery.",
+                    "shotguns": "Shotguns cover shotguns."
+                },
+                "barrel": {
+                    "field": "Firearm Barrel",
+                    "xs": "Extra-Small",
+                    "s": "Small",
+                    "m": "Medium",
+                    "l": "Large",
+                    "xl": "Extra-Large",
+                    "xxl": "Extreme"
+                },
+                "barrelLengths": {
+                    "xs": "11 cm and smaller",
+                    "s": "12 cm - 35 cm",
+                    "m": "36 cm - 40 cm",
+                    "l": "41 cm - 200 cm",
+                    "xl": "201 cm - 548 cm",
+                    "xxl": "549 cm and larger"
+                },
+                "barrelDescriptions": {
+                    "xs": "Derringers, small pistols, cut-down SMGs",
+                    "s": "Standard and larger pistol barrels, SMGs, short-barrel carbines",
+                    "m": "Shotguns, rifles, carbines, short-barrel LMGs",
+                    "l": "Snipers, machine guns, LMGs",
+                    "xl": "Autocannons, short cannons",
+                    "xxl": "Cannons, long-barrel autocannons, artillery"
+                },
+                "bulletDiameter": {
+                    "field": "Bullet Diameter",
+                    "description": "Diameter of the bullet in millimeters, or gauge of the shotgun shell."
+                },
+                "caseLength": {
+                    "field": "Case Length",
+                    "description": "Length of the case in millimeters."
+                },
+                "singleUse": {
+                    "field": "Single Use",
+                    "description": "Given to explosives that can only be used once, such as grenades."
+                }
+            },
+            "newItem": "New Weapon"
+        },
+        "trainings": {
+            "equipment": {
+                "basic": "Basic",
+                "infantry": "Infantry",
+                "heavy": "Heavy",
+                "advanced": "Advanced",
+                "launcher": "Launcher",
+                "range": "Range",
+                "ordnance": "Ordnance",
+                "cannon": "Cannon",
+                "melee": "Melee"
+            },
+            "examples": {
+                "basic": "Pistol, Knife, Shotgun",
+                "infantry": "Rifle, Carbine, SMG, Grenade",
+                "heavy": "Light Machine Gun, Machine Gun, Heavy Machine Gun",
+                "advanced": "Energy Weapon, Railgun, Chemical Sprayer, Beam",
+                "launcher": "Missile Launcher, Rocket Launcher, Grenade Launcher",
+                "range": "Sniper Rifle",
+                "ordnance": "Satchel Charge, Demolition, Ordnance, Landmine",
+                "cannon": "Cannon, Mortar Cannon, Autocannon, Coilgun",
+                "melee": "All non-knife Melee Weapons and Physical Shields"
+            },
+            "factions": {
+                "unsc": "UNSC",
+                "covenant": "Covenant",
+                "forerunner": "Forerunner"
+            }
+        },
+        "hitLocations": {
+            "body": {
+                "chest": {
+                    "location": "Chest",
+                    "noOrgan": "Ribcage, No Organ Struck",
+                    "lung": "Lung",
+                    "heart": "Heart",
+                    "spine": "Spine",
+                    "intestines": "Intestines",
+                    "pelvis": "Pelvis"
+                },
+                "leg": {
+                    "left": "Left Leg",
+                    "right": "Right Leg",
+                    "hip": "Hip",
+                    "thigh": "Thigh",
+                    "knee": "Knee",
+                    "shin": "Shin",
+                    "foot": "Foot"
+                },
+                "arm": {
+                    "left": "Left Arm",
+                    "right": "Right Arm",
+                    "shoulder": "Shoulder",
+                    "bicep": "Bicep",
+                    "elbow": "Elbow",
+                    "forearm": "Forearm",
+                    "hand": "Hand"
+                },
+                "head": {
+                    "location": "Head",
+                    "ear": "Ear",
+                    "forehead": "Forehead",
+                    "eye": "Eye",
+                    "nose": "Nose",
+                    "mouth": "Mouth",
+                    "neck": "Neck"
+                }
+            },
+            "organ": {
+              "kidney": "Kidney",
+              "liver": "Liver",
+              "stomach": "Stomach"
+            },
+            "side": {
+                "left": "Left",
+                "right": "Right"
+            },
+            "vehicle": {
+                "wep": "Weapon",
+                "mob": "Mobility",
+                "eng": "Engine",
+                "op": "Optics",
+                "hull": "Hull"
+            }
+        }
+    },
+    "SETTINGS": {
+        "criticalFailureThreshold": {
+            "name": "Critical Failure Threshold",
+            "label": "Rolling this number or greater will result in a Critical Failure on any Test."
+        },
+        "criticalHitResult": {
+            "name": "Critical Hit Damage Method",
+            "label": "How the damage for a Critical Hit will resolve. NOTE: Special Damage is currently not implemented, and must be calculated by the Player.",
+            "special": "Special Damage",
+            "explode": "Explode",
+            "explodeOnce": "Explode Once"
+        },
+        "enduringVersion": {
+            "name": "Enduring: Levels of Fatigue Ignored",
+            "label": "The levels of Fatigue ignored by the Enduring Outlier Trait. Set to 1 for Mythic 4.0 and earlier, or 2 for Mythic 4.5 and later."
+        },
+        "contaminationLevel": {
+            "name": "Flood Contamination Level",
+            "hint": "The current Contamination for a game featuring the Flood."
+        },
+        "floodDifficulty": {
+            "name": "Flood Difficulty",
+            "hint": "When using the Difficulty Swarm option, this dictates the Swarm size multiplier."
+        },
+        "swarmVersion": {
+            "name": "Flood Swarm Calculation Method",
+            "hint": "How a Flood Actor's Swarm value is calculated - whether by using the Contamination Level, the current Flood Difficulty, or manually by the GM.",
+            "contamination": "Contamination",
+            "difficulty": "Difficulty",
+            "manual": "Manual"
+        },
+        "ammoTracking": {
+            "name": "Ammo Tracking",
+            "hint": "How weapons track their available ammunition. Note: weapons with the Single-Loading special trait use the Ammo Pool logic in Magazines mode, too.",
+            "magazines": "Magazines - rounds remaining in magazine are lost",
+            "ammoPool": "Ammo Pool - mags are topped off, like the games",
+            "selfManaged": "Self-Managed - No automation will be applied"
+        },
+        "encumbrance": {
+            "name": "Encumbrance Calculation Method",
+            "hint": "How the system calculates encumbrance penalties based on carry weight.",
+            "standard": "Standard",
+            "simplified": "Simplified",
+            "off": "Off"
+        },
+        "rangeEffects": {
+          "name": "Apply Range Effects Automatically",
+          "hint": "When checked, bonuses and penalties on attack rolls, attack damage, and weapon pierce due to range from target will be applied automatically."
+        }
+    }
+}
