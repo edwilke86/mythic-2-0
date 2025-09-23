@@ -32,7 +32,7 @@ export default class MythicVehicleSheet extends ActorSheet {
           initial: 'summary'
         },
       ],
-      template: "systems/mythic/templates/sheets/vehicle-sheet.hbs"
+  template: "systems/mythic-2-0/templates/sheets/vehicle-sheet.hbs"
     });
   }
 

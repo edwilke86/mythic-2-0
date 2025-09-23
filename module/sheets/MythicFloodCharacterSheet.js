@@ -38,7 +38,7 @@ export default class MythicFloodCharacterSheet extends ActorSheet {
           initial: 'skills'
         }
       ],
-      template: "systems/mythic/templates/sheets/floodCharacter-sheet.hbs"
+  template: "systems/mythic-2-0/templates/sheets/floodCharacter-sheet.hbs"
     });
   }
 

@@ -38,7 +38,7 @@ export default class MythicBestiaryCharacterSheet extends ActorSheet {
           initial: 'skills'
         }
       ],
-      template: "systems/mythic/templates/sheets/bestiaryCharacter-sheet.hbs"
+  template: "systems/mythic-2-0/templates/sheets/bestiaryCharacter-sheet.hbs"
     });
   }
 

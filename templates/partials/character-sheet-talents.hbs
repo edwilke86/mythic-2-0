@@ -13,19 +13,19 @@
 <section class="talent-body">
   {{!-- Abilities & Traits Page: --}}
   <div class="tab" data-group="secondary" data-tab="abilities">
-    {{> "systems/mythic/templates/partials/character-sheet-abilities.hbs"}}
+    {{> "systems/mythic-2-0/templates/partials/character-sheet-abilities.hbs"}}
   </div>
 
   {{!-- Skills Page: --}}
   <div class="tab" data-group="secondary" data-tab="skills">
-    {{> "systems/mythic/templates/partials/character-sheet-skills.hbs"}}
+    {{> "systems/mythic-2-0/templates/partials/character-sheet-skills.hbs"}}
     {{#unless (eq actor.type "Flood")}}
-      {{> "systems/mythic/templates/partials/character-sheet-educations.hbs"}}
+      {{> "systems/mythic-2-0/templates/partials/character-sheet-educations.hbs"}}
     {{/unless}}
   </div>
 
   {{!-- Trainings Page: --}}
   <div class="tab" data-group="secondary" data-tab="trainings">
-    {{> "systems/mythic/templates/partials/character-sheet-trainings.hbs"}}
+    {{> "systems/mythic-2-0/templates/partials/character-sheet-trainings.hbs"}}
   </div>
 </section>

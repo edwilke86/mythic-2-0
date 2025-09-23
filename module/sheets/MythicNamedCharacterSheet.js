@@ -38,7 +38,7 @@ export default class MythicNamedCharacterSheet extends ActorSheet {
           initial: 'skills'
         }
       ],
-      template: "systems/mythic/templates/sheets/namedCharacter-sheet.hbs"
+  template: "systems/mythic-2-0/templates/sheets/namedCharacter-sheet.hbs"
     });
   }
 

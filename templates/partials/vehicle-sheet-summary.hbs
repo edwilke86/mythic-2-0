@@ -1,19 +1,19 @@
 <header class="sheet-header">
-  {{> "systems/mythic/templates/partials/vehicle-details.hbs"}}
+  {{> "systems/mythic-2-0/templates/partials/vehicle-details.hbs"}}
 </header>
 {{#unless system.automated}}
-  {{> "systems/mythic/templates/partials/vehicle-crew-manifest.hbs"}}
+  {{> "systems/mythic-2-0/templates/partials/vehicle-crew-manifest.hbs"}}
 {{/unless}}
 <div class="vehicle-summary">
   {{#if (eq system.propulsion.type "none")}}
     {{#if system.automated}}
-      {{> "systems/mythic/templates/partials/stationary.hbs"}}
+      {{> "systems/mythic-2-0/templates/partials/stationary.hbs"}}
     {{/if}}
   {{else if (eq system.propulsion.type "legs")}}
-    {{> "systems/mythic/templates/partials/walker.hbs"}}
+    {{> "systems/mythic-2-0/templates/partials/walker.hbs"}}
   {{else}}
-    {{> "systems/mythic/templates/partials/gauge.hbs"}}
+    {{> "systems/mythic-2-0/templates/partials/gauge.hbs"}}
   {{/if}}
-  {{> "systems/mythic/templates/partials/vehicle-stat-block.hbs"}}
+  {{> "systems/mythic-2-0/templates/partials/vehicle-stat-block.hbs"}}
 </div>
-{{> "systems/mythic/templates/partials/character-weapon-summary.hbs"}}
+{{> "systems/mythic-2-0/templates/partials/character-weapon-summary.hbs"}}

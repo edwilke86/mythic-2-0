@@ -381,7 +381,7 @@ function getAttackFlavor(group, type, fireMode) {
 }
 
 async function getAttackRollOptions() {
-  const template = "systems/mythic/templates/chat/attack-dialog.hbs";
+  const template = "systems/mythic-2-0/templates/chat/attack-dialog.hbs";
   const html = await renderTemplate(template, {});
   return new Promise(resolve => {
     const data = {
@@ -406,7 +406,7 @@ async function getAttackRollOptions() {
 
 async function getEvadeOptions(stat) {
   const i18nPath = stat === "AGI" ? "evade" : "parry";
-  const template = "systems/mythic/templates/chat/evade-dialog.hbs";
+  const template = "systems/mythic-2-0/templates/chat/evade-dialog.hbs";
   const html = await renderTemplate(template, {});
   return new Promise(resolve => {
     const data = {
@@ -458,7 +458,7 @@ function getSpecialRuleValues(hits, weaponData) {
 }
 
 async function getTestOptions(test) {
-  const template = "systems/mythic/templates/chat/test-dialog.hbs";
+  const template = "systems/mythic-2-0/templates/chat/test-dialog.hbs";
   const html = await renderTemplate(template, {});
   const title = CHARACTERISTICS[test] != undefined
               ? CHARACTERISTICS[test]

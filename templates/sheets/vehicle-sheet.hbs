@@ -1,4 +1,22 @@
-<form class="{{cssClass}}" autocomplete="off">
+<form class="{{cssC    {{!-- Summary Page --}}
+    <div class="tab" data-group="primary" data-tab="summary">
+      {{> "systems/mythic-2-0/templates/partials/vehicle-sheet-summary.hbs"}}
+    </div>
+
+    {{!-- Cargo Page --}}
+    <div class="tab" data-group="primary" data-tab="cargo">
+      {{> "systems/mythic-2-0/templates/partials/vehicle-sheet-cargo.hbs"}}
+    </div>
+
+    {{!-- Notes Page --}}
+    <div class="tab" data-group="primary" data-tab="notes">
+      {{> "systems/mythic-2-0/templates/partials/editor.hbs" content=system.notes target="system.notes" link="characterNav.notes"}}
+    </div>
+
+    {{!-- Settings Page --}}
+    <div class="tab" data-group="primary" data-tab="settings">
+      {{> "systems/mythic-2-0/templates/partials/vehicle-sheet-settings.hbs"}}
+    </div>e="off">
   {{!-- Sheet Tab Navigation --}}
   <nav class="sheet-tabs tabs" data-group="primary">
     <a class="item" data-tab="summary">
@@ -19,22 +37,22 @@
   <section class="sheet-body">
     {{!-- Summary Page: --}}
     <div class="tab" data-group="primary" data-tab="summary">
-      {{> "systems/mythic/templates/partials/vehicle-sheet-summary.hbs"}}
+      {{> "systems/mythic-2-0/templates/partials/vehicle-sheet-summary.hbs"}}
     </div>
 
     {{!-- Cargo Page: --}}
     <div class="tab" data-group="primary" data-tab="cargo">
-      {{> "systems/mythic/templates/partials/vehicle-sheet-cargo.hbs"}}
+      {{> "systems/mythic-2-0/templates/partials/vehicle-sheet-cargo.hbs"}}
     </div>
 
     {{!-- Notes Page: --}}
     <div class="tab" data-group="primary" data-tab="notes">
-      {{> "systems/mythic/templates/partials/editor.hbs" content=system.notes target="system.notes" link="characterNav.notes"}}
+      {{> "systems/mythic-2-0/templates/partials/editor.hbs" content=system.notes target="system.notes" link="characterNav.notes"}}
     </div>
 
     {{!-- Settings Page: --}}
     <div class="tab" data-group="primary" data-tab="settings">
-      {{> "systems/mythic/templates/partials/vehicle-sheet-settings.hbs"}}
+      {{> "systems/mythic-2-0/templates/partials/vehicle-sheet-settings.hbs"}}
     </div>
   </section>
 </form>

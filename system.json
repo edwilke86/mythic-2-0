@@ -13,9 +13,9 @@
   ],
   "changelog": "https://github.com/edwilke86/mythic-2.0/blob/main/CHANGELOG.md",
   "compatibility": {
-    "maximum": "12",
+    "maximum": "13",
     "minimum": "12",
-    "verified": "12"
+    "verified": "13.348"
   },
   "description": "An enhanced and expanded unofficial system implementation for playing the fan-made Mythic game on Foundry Virtual Tabletop. Based on the original work by Tyler Baum (augmentab), updated and improved by Dallas Scott Wilke.",
   "download": "https://github.com/edwilke86/mythic-2.0/releases/download/v2.0.0/mythic-2.0.zip",

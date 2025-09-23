@@ -34,7 +34,7 @@ export function addChatListeners(html) {
  * @returns {string} The raw HTML of the chat message to be posted.
  */
 export async function buildChatMessageContent(data) {
-  const template = `systems/mythic/templates/chat/${data.template}.hbs`;
+  const template = `systems/mythic-2-0/templates/chat/${data.template}.hbs`;
   return await renderTemplate(template, data);
 }
 
@@ -113,7 +113,7 @@ export async function postChatMessage(data, actor) {
 }
 
 async function getScatterOptions(degrees = 0) {
-  const template = "systems/mythic/templates/chat/scatter-dialog.hbs";
+  const template = "systems/mythic-2-0/templates/chat/scatter-dialog.hbs";
   const html = await renderTemplate(template, {dof: degrees});
   return new Promise(resolve => {
     const data = {
@@ -137,7 +137,7 @@ async function getScatterOptions(degrees = 0) {
 }
 
 async function getSpecialOptions(rule) {
-  const template = "systems/mythic/templates/chat/special-rule-dialog.hbs";
+  const template = "systems/mythic-2-0/templates/chat/special-rule-dialog.hbs";
   const html = await renderTemplate(template, {rule: rule});
   const name = localize("mythic.weaponSheet.specialRules." + rule);
   return new Promise(resolve => {
